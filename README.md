@@ -59,10 +59,33 @@ transcribe-translate/
     └── indian-languages.md          honorifics, code-switching, idioms, transliteration
 ```
 
-## Installing the skill
+## Install
 
-Download `transcribe-translate.skill` and install it in Claude Code or Claude.ai. It loads whenever
-you paste a transcript or ask to translate a spoken-word source.
+Pick whichever suits you. Once installed, the skill loads whenever you paste a transcript or ask to
+translate a spoken-word source.
+
+**1. Clone into your Claude Code skills folder** — the repo becomes the skill:
+
+```bash
+git clone https://github.com/PDLAB-me/Skills-For-Journalist-By-Sandeep-Amar-Transcribe-and-Translate.git ~/.claude/skills/transcribe-translate
+```
+
+Restart Claude Code and it's available. (The folder name `transcribe-translate` is what matters, not
+the long repo name.)
+
+**2. Install the packaged `.skill` file** — no terminal needed:
+
+Download **`transcribe-translate.skill`** from this repo, open it in Claude Code or Claude.ai, and
+click **Save skill**. Best for non-technical users.
+
+**3. One command via the marketplace** — the smoothest option:
+
+```
+/plugin marketplace add PDLAB-me/Skills-For-Journalist-By-Sandeep-Amar
+/plugin install transcribe-translate@sandeep-amar
+```
+
+Then run `/reload-plugins` to activate it in the current session.
 
 ---
 
